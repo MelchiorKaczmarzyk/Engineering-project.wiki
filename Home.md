@@ -1,6 +1,6 @@
 # Welcome to RPGroup - the project for my engineering thesis!
 ## RPGroup is a social networking application for role-playing games enthusiasts designed to help them find a group to play with.
-The application consists of frontend created using Angular framework and backend buily with ASP.NET Core. It offers features such us registering an account, personalisation of the user's profile, user roles, browsing and filtering available game sessions and creating new ones, signing up for games and admin panel, which allows for managing the system.
+The application consists of frontend created using Angular framework and backend built with ASP.NET Core. It offers features such us registering an account, personalisation of the user's profile, user roles, browsing and filtering available game sessions and creating new ones, signing up for games and admin panel, which allows for managing the system.
 
 **Starting page:**
 ![welcome](https://github.com/user-attachments/assets/a8dafa6a-ae3f-4136-8d9f-f5b136bc237e)
